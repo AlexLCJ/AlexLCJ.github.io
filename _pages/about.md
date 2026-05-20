@@ -203,7 +203,4 @@ Axure, Modao, XMind, PRD writing, Word, Excel, PowerPoint.
   <div class="global-attention__widget global-attention__widget--map">
     <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=UJyfntu5Fzz2jxF6MpE4gfS8JMH5B0qdK33lUv2lTnc&cl=ffffff&w=a"></script>
   </div>
-  <div class="global-attention__widget global-attention__widget--globe">
-    <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=t09TrBWddYgFhJJjUbuX9HbwW5mHo0-vAsFwF2_Sqz8"></script>
-  </div>
 </div>

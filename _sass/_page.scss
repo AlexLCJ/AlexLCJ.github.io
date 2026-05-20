@@ -222,7 +222,7 @@
   }
 
   .global-attention {
-    max-width: 760px;
+    max-width: 420px;
     margin: 1.25em auto 2em;
     padding: 1em;
     border: 1px solid mix(#fff, $border-color, 30%);
@@ -233,11 +233,9 @@
 
   .global-attention--live {
     display: grid;
-    grid-template-columns: minmax(240px, 340px) minmax(220px, 280px);
-    gap: 1em;
+    grid-template-columns: minmax(240px, 340px);
     align-items: center;
     justify-content: center;
-    min-height: 220px;
     text-align: center;
   }
 
@@ -249,10 +247,6 @@
 
   .global-attention__widget--map {
     max-width: 340px;
-  }
-
-  .global-attention__widget--globe {
-    max-width: 280px;
   }
 
   .global-attention__widget a {
@@ -278,14 +272,6 @@
     width: 100% !important;
   }
 
-  .global-attention__widget--globe iframe,
-  .global-attention__widget--globe canvas,
-  .global-attention__widget--globe img,
-  .global-attention__widget--globe object,
-  .global-attention__widget--globe embed {
-    width: 100% !important;
-  }
-
   @include breakpoint(max-width $medium) {
     .entry-card--media {
       grid-template-columns: 1fr;
@@ -302,12 +288,10 @@
 
     .global-attention--live {
       grid-template-columns: minmax(0, 1fr);
-      gap: 0.85em;
       min-height: 0;
     }
 
-    .global-attention__widget--map,
-    .global-attention__widget--globe {
+    .global-attention__widget--map {
       max-width: 320px;
     }
   }

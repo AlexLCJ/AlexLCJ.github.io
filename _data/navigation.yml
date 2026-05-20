@@ -9,7 +9,7 @@ main:
   - title: "News"
     url: "#news"
 
-  - title: "Manuscripts"
+  - title: "Publications"
     url: "#manuscripts"
 
   - title: "Projects"
@@ -21,5 +21,5 @@ main:
   - title: "Honors"
     url: "#honors"
 
-  - title: "Skills"
-    url: "#skills"
+  - title: "Global Attention"
+    url: "#global-attention"
