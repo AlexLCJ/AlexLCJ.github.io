@@ -201,29 +201,11 @@ Axure, Modao, XMind, PRD writing, Word, Excel, PowerPoint.
 
 # 🌏 Global attention
 
-<div class="global-attention" role="img" aria-label="A stylized world map showing selected global attention points">
-  <div class="global-attention__map">
-    <div class="global-attention__zoom" aria-hidden="true">
-      <span>+</span>
-      <span>-</span>
-    </div>
-    <svg viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path class="global-attention__land" d="M126 116c-28-17-60-7-74 20-12 23-1 52 26 63 24 10 51 2 67-18 14-18 9-48-19-65Zm70-44c-27-16-62-8-82 17-17 21-13 54 9 70 24 17 62 11 84-12 22-24 17-59-11-75Zm82 71c-28-10-56 6-63 35-6 27 10 57 38 68 28 10 58-4 68-32 10-29-14-62-43-71Z"/>
-      <path class="global-attention__land" d="M278 221c-21 12-28 41-17 67 11 25 38 42 58 33 22-10 31-40 20-68-11-28-39-44-61-32Z"/>
-      <path class="global-attention__land" d="M424 92c-26-7-52 8-58 32-6 25 13 49 42 54 31 6 61-8 67-33 6-24-20-47-51-53Zm92 14c-25-8-54 3-64 24-11 23 4 49 33 58 30 9 62-1 72-24 10-22-12-50-41-58Zm103-5c-29-8-65 1-82 23-17 21-8 48 20 61 29 13 67 5 88-18 20-23 5-57-26-66Zm118 26c-31-10-70-3-91 18-21 20-15 51 13 68 31 19 77 13 100-13 22-25 10-61-22-73Z"/>
-      <path class="global-attention__land" d="M482 185c-34 9-54 42-45 75 8 31 41 52 73 45 34-8 55-43 46-77-8-32-41-51-74-43Z"/>
-      <path class="global-attention__land" d="M713 221c-25 6-41 28-35 49 6 22 32 34 58 28 26-6 43-28 36-50-7-21-33-33-59-27Zm73 36c-15 4-24 17-20 30 4 12 18 19 33 16 15-4 24-17 20-30-4-13-18-20-33-16Z"/>
-      <circle class="global-attention__pin" cx="157" cy="129" r="6"/>
-      <circle class="global-attention__pin" cx="181" cy="144" r="6"/>
-      <circle class="global-attention__pin" cx="208" cy="116" r="6"/>
-      <circle class="global-attention__pin" cx="250" cy="174" r="6"/>
-      <circle class="global-attention__pin" cx="317" cy="259" r="6"/>
-      <circle class="global-attention__pin" cx="448" cy="126" r="6"/>
-      <circle class="global-attention__pin" cx="530" cy="151" r="6"/>
-      <circle class="global-attention__pin" cx="607" cy="142" r="6"/>
-      <circle class="global-attention__pin" cx="646" cy="164" r="6"/>
-      <circle class="global-attention__pin" cx="698" cy="183" r="6"/>
-      <circle class="global-attention__pin" cx="748" cy="247" r="6"/>
-    </svg>
+<div class="global-attention global-attention--live">
+  <div class="global-attention__widget global-attention__widget--map">
+    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=UJyfntu5Fzz2jxF6MpE4gfS8JMH5B0qdK33lUv2lTnc&cl=ffffff&w=a"></script>
+  </div>
+  <div class="global-attention__widget global-attention__widget--globe">
+    <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=t09TrBWddYgFhJJjUbuX9HbwW5mHo0-vAsFwF2_Sqz8"></script>
   </div>
 </div>
