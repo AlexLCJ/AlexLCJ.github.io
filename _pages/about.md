@@ -138,9 +138,6 @@ Studied noisy financial time-series prediction with a focus on neural sequence m
 
 Worked on MaXiaoI, and exploring Chat2SQL. 
 
-<!-- I designed a quality evaluation pipeline by sampling 1000+ bad cases and high-priority user queries, constructing user-intent categories, iterating six versions of evaluation prompts, and building an "AI labeling -> consistency evaluation -> dashboard" workflow.
-
-I also supported knowledge-base expansion and feature iteration, including web search and Feishu knowledge-base integration. The assistant's answer accuracy improved from 83% to 90%, while quality-inspection consistency reached 89%, 11.3% above the benchmark. For executive data-query needs, I explored an NL2SQL MVP based on OpenSearch-SQL and later designed a 40+ field wide table for employee information retrieval, improving query reliability to near 100% in the covered scenarios. -->
 </div>
 
 <div class="entry-card" markdown="1">
@@ -150,9 +147,6 @@ I also supported knowledge-base expansion and feature iteration, including web s
 
 Worked on customer analysis, customer segmentation, and risk prediction for margin-trading business scenarios. 
 
-<!-- I analyzed 40k+ customer records with pandas, NumPy, and scikit-learn, completed data completeness and distribution analysis, engineered 220+ features, and trained models with BERT, LightGBM, and decision trees under k-fold cross-validation.
-
-The customer classification model reached Acc@99.6%, while a RandomForest + LightGBM ensemble for risk prediction reached Acc@99.1%. I also applied KMeans++ clustering to secondary customer groups to support intelligent profiling and real-time risk warning. -->
 </div>
 
 <span class='anchor' id='honors'></span>
