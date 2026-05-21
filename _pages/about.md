@@ -38,6 +38,7 @@ Core coursework: Machine Learning Algorithms (94), Neural Networks and Deep Lear
 
 - *2026.05*: 'ZhiPing Classroom' was selected for the 2026 CQUPT's Innovation and Entrepreneurship Incubation Base.
 - *2026.03*: Received a Kaggle Silver Medal in the Recod.ai/LUC Scientific Image Tamper Detection Challenge, ranking 64/1564 (Top 4%).
+- *2025.12*: Third Prize, Academic Scholarship
 - *2025.10*: Started research on financial time-series forecasting with deep learning and granular-ball computing.
 - *2025.11*: The National Undergraduate Innovation Project "Erlang Tianyan" was selected for the National College Student Innovation Annual Conference.
 
@@ -154,8 +155,13 @@ Worked on customer analysis, customer segmentation, and risk prediction for marg
 # Honors and Awards
 
 - *2026.04*: Kaggle Silver Medal, Recod.ai/LUC Scientific Image Tamper Detection Challenge, Rank 64/1564 (Top 4%).
+- *2025.12*: Third Prize, Academic Scholarship
 - *2025.11*: Selected for the National College Student Innovation Annual Conference.
+- *2025.06*: Outstanding Completion: The National College Students' Innovation and Entrepreneurship Program.
 - *2025.05*: First Prize, CQUPT's Mathematical Modeling Competition.
+- *2025.03*: Science and Technology Innovation Star.
+- *2025.01*: Advanced individual in technological academic innovation.
+- *2024.12*: Third Prize, Academic Scholarship.
 - *2024.09*: First Prize, Chongqing Division, "Higher Education Press Cup" Mathematical Modeling Competition.
 - *2024.08*: National Third Prize, 5th Huashu Cup Mathematical Modeling Competition.
 - *2025.05*: Second Prize, CQUPT's Mathematical Modeling Competition.
