@@ -1,0 +1,72 @@
+:root{--ink:#171717;--muted:#333333;--accent:#34665b;--line:#dce4df;--paper:#fbfcfa;--soft:#f0f5f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.68}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline} .site-header{border-bottom:1px solid var(--line);background:rgba(251,252,250,.96)}.header-inner{max-width:1200px;margin:auto;min-height:78px;padding:0 30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 12px/1.4 Arial,sans-serif;letter-spacing:.11em;color:var(--ink);white-space:nowrap}.brand span{font-weight:400;color:#89938e}.header-inner nav{display:flex;gap:23px;flex-wrap:wrap}.header-inner nav a{font:600 12px/1.4 Arial,sans-serif;color:#5d6865}.site-layout{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:240px minmax(0,1fr);gap:100px;padding:76px 30px 70px}.profile{align-self:start;position:sticky;top:35px}.portrait{display:block;width:210px;height:245px;object-fit:cover;object-position:center top;border-radius:3px}.profile h1{font-size:24px;line-height:1.3;margin:22px 0 8px;letter-spacing:-.03em}.chinese-name{display:block;font-family:KaiTi,STKaiti,"Kaiti SC","楷体",serif;font-weight:400;font-size:21px;letter-spacing:.12em;margin-top:6px}.profile-role{margin:12px 0;font-size:14px;color:#53635e}.profile-location{font:12px/1.5 Arial,sans-serif;color:#87908d;margin:20px 0}.profile-links{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:8px}.profile-links a{font:13px/1.5 Arial,sans-serif;color:#445954}.profile-links span{color:#7b9a8f;margin-right:8px}.content{max-width:790px;min-width:0}.intro{padding:2px 0 43px}.eyebrow{font:700 10px/1.3 Arial,sans-serif;letter-spacing:.19em;color:var(--accent);margin:0 0 15px}.intro h2{font-weight:400;font-size:52px;letter-spacing:-.055em;line-height:1.08;margin:0 0 16px}.intro-dot{color:#81a99a}.intro-lead{font-size:20px;line-height:1.45;color:#303030;margin:0 0 23px}.intro p:not(.eyebrow):not(.intro-lead){color:#202020;margin:0 0 14px}.interest-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:23px}.interest-list span{font:11px/1.4 Arial,sans-serif;letter-spacing:.02em;color:#41685d;background:var(--soft);border:1px solid #e0ebe4;border-radius:3px;padding:6px 9px}.section{border-top:1px solid var(--line);padding:31px 0 32px;scroll-margin-top:20px}.section-heading{display:flex;align-items:baseline;gap:15px;margin-bottom:24px}.section-heading>span{font:10px/1 Arial,sans-serif;letter-spacing:.08em;color:#85a499}.section-heading h2{font-size:26px;line-height:1.2;letter-spacing:-.03em;margin:0}.entry{margin:0 0 24px}.entry:last-child{margin-bottom:0}.entry-head{display:flex;justify-content:space-between;gap:15px;align-items:baseline}.entry h3,.publication h3{font-size:17px;line-height:1.4;margin:0;font-weight:700}.entry p,.publication p{font-size:14px;line-height:1.65;color:#262626;margin:5px 0}.entry .entry-sub{color:#333;font-size:13px}.sub-note{color:#82928a}.date{font:11px/1.4 Arial,sans-serif;color:#4b4b4b;white-space:nowrap}.publication{background:#f1f6f2;border-left:3px solid #8bad9d;padding:23px 25px}.publication-label{font:700 10px/1.3 Arial,sans-serif!important;letter-spacing:.12em;color:#598074!important;margin:0 0 12px!important}.publication-label span{margin-left:9px;color:#8fa399}.publication h3{margin-bottom:10px}.publication h3 a{color:#244b42}.publication p strong{color:#263b35}.text-link{display:inline-block;font:700 11px/1.4 Arial,sans-serif;letter-spacing:.04em;margin-top:12px}.honors{list-style:none;padding:0;margin:0}.honors li{display:flex;gap:22px;font-size:14px;color:#262626;padding:7px 0}.honors li span{font:11px/1.7 Arial,sans-serif;color:#4b4b4b}footer{border-top:1px solid var(--line);color:#87928d;font:11px/1.5 Arial,sans-serif}footer div{max-width:1200px;margin:auto;padding:22px 30px}footer span{float:right;color:#a0aaa5}@media(max-width:800px){.header-inner{align-items:flex-start;flex-direction:column;padding:20px 22px;gap:15px}.header-inner nav{gap:12px 18px}.site-layout{grid-template-columns:1fr;gap:45px;padding:38px 22px 50px}.profile{position:static;display:grid;grid-template-columns:105px 1fr;column-gap:20px;align-items:start}.portrait{width:105px;height:125px;grid-row:span 4}.profile h1{margin:0}.profile-role{margin:5px 0}.profile-location{margin:5px 0}.profile-links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:18px}.intro h2{font-size:42px}.entry-head{display:block}.date{display:block;margin-top:3px}.section{padding:27px 0}.section-heading{margin-bottom:20px}footer div{padding:20px 22px}}@media(max-width:400px){.header-inner nav{gap:10px 14px}.intro h2{font-size:37px}.publication{padding:19px}.brand span{display:none}}
+
+/* Keep navigation visible without covering section headings. */
+.site-header{position:sticky;top:0;z-index:100}
+.profile{top:100px}
+.intro,.section{scroll-margin-top:100px}
+@media(max-width:800px){.intro,.section{scroll-margin-top:150px}}
+
+/* Contact details stay visible as descriptive, clickable links. */
+.profile-links{border:0;padding-top:8px;gap:12px}
+.profile-links .profile-link{display:flex;align-items:flex-start;gap:11px;color:#303a37;font:13px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+.profile-link svg{width:16px;height:16px;flex:none;fill:#53645e;margin-top:2px}
+.profile-links .profile-link span{color:inherit;margin:0}
+@media(max-width:800px){.profile-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}}
+@media(max-width:400px){.profile-links{grid-template-columns:1fr}}
+
+/* A more comfortable reading scale across the academic homepage. */
+body{font-size:18px}
+.brand{font-size:14px}
+.header-inner nav a{font-size:14px}
+.profile h1{font-size:27px}
+.chinese-name{font-size:23px}
+.profile-role{font-size:16px}
+.profile-links .profile-link{font-size:15px}
+.profile-link svg{width:18px;height:18px}
+.intro-lead{font-size:22px}
+.intro p:not(.eyebrow):not(.intro-lead){font-size:18px}
+.interest-list span{font-size:13px}
+.section-heading h2{font-size:29px}
+.entry h3,.publication h3{font-size:19px}
+.entry p,.publication p{font-size:16px}
+.entry .entry-sub{font-size:15px}
+.date{font-size:13px}
+.honors li{font-size:16px}
+.honors li span{font-size:13px}
+.text-link{font-size:13px}
+@media(max-width:800px){.header-inner nav a{font-size:13px}.intro p:not(.eyebrow):not(.intro-lead){font-size:17px}.profile-links .profile-link{font-size:14px}}
+
+/* Company marks sit alongside each experience without disturbing the text. */
+.experience-entry{display:flow-root;min-height:76px}
+.experience-entry .company-logo{float:right;width:115px;height:58px;object-fit:contain;margin:0 0 8px 22px}
+.experience-entry .company-logo--mashang{background:#0966e8;padding:10px 8px;border-radius:3px}
+.experience-entry .company-logo--southwest{width:120px}
+@media(max-width:500px){.experience-entry .company-logo{width:90px;height:46px;margin-left:14px}.experience-entry .company-logo--southwest{width:95px}}
+
+/* Give the main column more room on wide screens. */
+@media(min-width:801px){
+  .site-layout{max-width:1400px;grid-template-columns:240px minmax(0,1fr);gap:72px}
+  .header-inner,footer div{max-width:1400px}
+  .content{max-width:none}
+}
+
+/* Align school and company marks to the left of their details. */
+.institution-entry,.experience-entry{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:start}
+.institution-entry .institution-logo,.experience-entry .company-logo{display:block;float:none;width:120px;height:64px;object-fit:contain;margin:0}
+.institution-entry .institution-logo[src$="cqupt.png"]{width:64px}
+.institution-details{min-width:0}
+@media(max-width:500px){.institution-entry,.experience-entry{grid-template-columns:75px minmax(0,1fr);gap:14px}.institution-entry .institution-logo,.experience-entry .company-logo{width:75px;height:52px}.institution-entry .institution-logo[src$="cqupt.png"]{width:52px}}
+
+/* Show the emblem and the brand mark directly on the page background. */
+.institution-entry .institution-logo[src$="cuhk.png"]{width:64px}
+.experience-entry .company-logo--mashang{background:transparent;padding:0;border-radius:0;filter:brightness(0) saturate(100%) invert(29%) sepia(99%) saturate(2302%) hue-rotate(202deg) brightness(96%) contrast(98%)}
+@media(max-width:500px){.institution-entry .institution-logo[src$="cuhk.png"]{width:52px}}
+
+/* Education uses its own compact emblem column. */
+.institution-entry{grid-template-columns:64px minmax(0,1fr);gap:22px}
+.institution-entry .institution-logo{justify-self:center}
+@media(max-width:500px){.institution-entry{grid-template-columns:52px minmax(0,1fr);gap:14px}}
+
+/* Make the greeting easier to read. */
+.eyebrow{font-size:15px;letter-spacing:.15em}

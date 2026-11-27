@@ -1,212 +1,100 @@
 ---
+layout: academic
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
 ---
-
-<span class='anchor' id='about'></span>
-
-# About
-
-<div class="profile-lede" markdown="1">
-
-I am an undergraduate student at **Chongqing University of Posts and Telecommunications (CQUPT)**, pursuing a dual bachelor's degree in **Intelligence Science and Technology** and **Mathematics and Applied Mathematics**. My work focuses on applied machine learning, computer vision, financial time-series forecasting, and LLM-enabled AI systems.
-
-I am interested in building reliable AI systems that connect model design, evaluation, and deployment. Recent work includes scientific image tamper detection, granular-ball-enhanced time-series forecasting, intelligent homework assessment with LLM workflows, and evaluation pipelines for enterprise question-answering assistants.
-
-</div>
-
-<span class='anchor' id='education'></span>
-
-# Education
-
-<div class="entry-card" markdown="1">
-<div class="entry-meta">Chongqing University of Posts and Telecommunications | 2023.09 - 2027.06 expected</div>
-
-**B.S. in Intelligence Science and Technology + B.S. in Mathematics and Applied Mathematics**
-
-Core coursework: Machine Learning Algorithms (94), Neural Networks and Deep Learning (94), Statistics (90), Probability Theory and Stochastic Processes (88), and Data Analysis (96).
-</div>
-
-<span class='anchor' id='news'></span>
-
-# News 🔥
-
-- *2026.05*: 'ZhiPing Classroom' was selected for the 2026 CQUPT's Innovation and Entrepreneurship Incubation Base.
-- *2026.03*: Received a Kaggle Silver Medal in the Recod.ai/LUC Scientific Image Tamper Detection Challenge, ranking 64/1564 (Top 4%).
-- *2025.12*: Third Prize, Academic Scholarship
-- *2025.10*: Started research on financial time-series forecasting with deep learning and granular-ball computing.
-- *2025.11*: The National Undergraduate Innovation Project "Erlang Tianyan" was selected for the National College Student Innovation Annual Conference.
-
-<span class='anchor' id='manuscripts'></span>
-
-# Publications
-
-<div class="entry-card" markdown="1">
-<span class="entry-tag">Under Review</span>
-
-**GBT-BiLSTM: A Novel Fusion Network with Granular-Ball Computing for Financial Time Series Forecasting**
-
-**Changjun Li**, et al.<br>
-Manuscript under review at *Expert Systems with Applications*.
-
-This work studies financial time-series forecasting under noisy market conditions by combining granular-ball computing with bidirectional LSTM modeling.
-</div>
-
-<div class="entry-card" markdown="1">
-<span class="entry-tag">Under Review</span>
-
-**At-BiMaLSTM-QR: A Bidirectional Memory-Augmented LSTM Network Based on Attention Mechanism and Quantile Loss**
-
-Collaborative work.<br>
-Manuscript under review at *Computational Economics*.
-
-This work explores memory-augmented recurrent modeling, attention mechanisms, and quantile loss for robust financial forecasting.
-</div>
-
-<span class='anchor' id='projects'></span>
-
-# Selected Research Projects
-
-<div class="entry-card entry-card--media" markdown="1">
-<div class="entry-card-image">
-  <img src="Reference/Kaggle.png" alt="Kaggle Silver Medal certificate">
-  <span>Kaggle Silver Medal</span>
-</div>
-<div class="entry-card-body" markdown="1">
-<div class="entry-meta">Recod.ai/LUC Scientific Image Tamper Detection Challenge | Independent Research | 2025.11 - 2026.03</div>
-
-**Scientific Image Manipulation Detection**
-
-Designed a CNN-DINOv2 hybrid model for pixel-level tamper segmentation and image authenticity classification. The system freezes DINOv2 for global context extraction and uses a lightweight four-layer CNN decoder to upsample 768-dimensional features into full-resolution probability maps. I also introduced test-time augmentation and a Sobel-gradient-based adaptive mask post-processing strategy to reduce false positives.
-
-**Result:** Kaggle Silver Medal, Rank 64/1564, Top 4%.
-</div>
-</div>
-
-<div class="entry-card entry-card--media" markdown="1">
-<div class="entry-card-image">
-  <img src="Reference/国创会.jpg" alt="National College Student Innovation Annual Conference certificate">
-  <span>National Innovation Annual Conference</span>
-</div>
-<div class="entry-card-body" markdown="1">
-<div class="entry-meta">National Undergraduate Innovation Project | Algorithm Engineer | 2024.07 - 2025.10</div>
-
-**Erlang Tianyan: Head-Mounted 3D Reconstruction and Target Perception**
-
-Built a 9-class military target recognition dataset from 3412 labeled images and trained a CLAHE + CBAM-YOLOv10 model for complex battlefield environments. The model was deployed on Jetson Nano with TensorRT for real-time end-to-end detection and tracking.
-
-**Result:** 12 FPS inference, P@0.981, R@0.970, mAP50-95@0.815; the project completed as an excellent national innovation project and was selected for the 2025 National College Student Innovation Annual Conference.
-</div>
-</div>
-
-<div class="entry-card entry-card--media" markdown="1">
-<div class="entry-card-image">
-  <img src="Reference/智评学堂.png" alt="ZhiPing Classroom project interface">
-  <span>ZhiPing Classroom</span>
-</div>
-<div class="entry-card-body" markdown="1">
-<div class="entry-meta">ZhiPing Classroom | Product Manager / AI System Design | 2026.01 - Present</div>
-
-**Intelligent Homework Assessment System**
-
-Participated in the design and delivery of an intelligent homework grading system for teachers and students. I designed role-based access control for students, teachers, and administrators, built custom question-bank workflows, and integrated LLM-based answer extraction and grading for text, images, and code submissions.
-
-**Result:** Served 1000+ students across 17 courses and entered CQUPT's Innovation and Entrepreneurship Incubation Base.
-</div>
-</div>
-
-<!-- <div class="entry-card" markdown="1">
-<div class="entry-meta">Financial Time-Series Modeling | Research Assistant | 2025.10 - Present</div>
-
-**Deep Learning and Granular Computing for Financial Forecasting**
-
-Studied noisy financial time-series prediction with a focus on neural sequence modeling, granular-ball computing, attention mechanisms, and uncertainty-aware objectives. This line of work supports the manuscripts currently under review.
-</div> -->
-
-<span class='anchor' id='internships'></span>
-
-# Internship Experience
-
-<div class="entry-card" markdown="1">
-<div class="entry-meta">MaShang Consumer Finance | Enterprise Digitalization Department, HR Product Team | 2025.06 - 2025.09</div>
-
-**AI Product Manager Intern**
-
-Worked on MaXiaoI, and exploring Chat2SQL. 
-
-</div>
-
-<div class="entry-card" markdown="1">
-<div class="entry-meta">Southwest Securities | Financial Technology Department | 2025.01 - 2025.03</div>
-
-**Algorithm Engineer Intern**
-
-Worked on customer analysis, customer segmentation, and risk prediction for margin-trading business scenarios. 
-
-</div>
-
-<span class='anchor' id='honors'></span>
-
-# Honors and Awards
-
-- *2026.04*: Kaggle Silver Medal, Recod.ai/LUC Scientific Image Tamper Detection Challenge, Rank 64/1564 (Top 4%).
-- *2025.12*: Third Prize, Academic Scholarship
-- *2025.11*: Selected for the National College Student Innovation Annual Conference.
-- *2025.06*: Outstanding Completion: The National College Students' Innovation and Entrepreneurship Program.
-- *2025.05*: First Prize, CQUPT's Mathematical Modeling Competition.
-- *2025.03*: Science and Technology Innovation Star.
-- *2025.01*: Advanced individual in technological academic innovation.
-- *2024.12*: Third Prize, Academic Scholarship.
-- *2024.09*: First Prize, Chongqing Division, "Higher Education Press Cup" Mathematical Modeling Competition.
-- *2024.08*: National Third Prize, 5th Huashu Cup Mathematical Modeling Competition.
-- *2025.05*: Second Prize, CQUPT's Mathematical Modeling Competition.
-- *2024.04*: Third Prize, 14th MathorCup Mathematical Modeling Competition.
-
-<span class='anchor' id='skills'></span>
-
-<!-- # Technical Skills
-
-<div class="skill-grid" markdown="1">
-
-<div markdown="1">
-**Machine Learning & Data**
-
-Python, SQL, pandas, NumPy, scikit-learn, BERT, LightGBM, Random Forest, Decision Trees, KMeans++.
-</div>
-
-<div markdown="1">
-**Computer Vision & Deployment**
-
-DINOv2, CNN decoders, YOLOv10, CLAHE, CBAM, TensorRT, Jetson Nano, LabelImg.
-</div>
-
-<div markdown="1">
-**LLM Systems**
-
-Prompt engineering, LLM evaluation, workflow and agent construction, NL2SQL exploration, Dify-like platforms, MCP-based tool integration.
-</div>
-
-<div markdown="1">
-**Product & Research Tools**
-
-Axure, Modao, XMind, PRD writing, Word, Excel, PowerPoint.
-</div>
-
-</div>
-
-**Certificates:** CET-6, Huawei Kunpeng HPC Solution Certification, Tencent Future PM Creation Camp Advanced Trainee, MaShang Junior AI Engineer. -->
-
-<span class='anchor' id='global-attention'></span>
-
-# 🌏 Global attention
-
-<div class="global-attention global-attention--live">
-  <div class="global-attention__widget global-attention__widget--map">
-    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=UJyfntu5Fzz2jxF6MpE4gfS8JMH5B0qdK33lUv2lTnc&cl=ffffff&w=a"></script>
+<section id="about" class="intro">
+  <p class="eyebrow">HELLO, I'M</p>
+  <h2>Changjun Li<span class="intro-dot">.</span></h2>
+  <p>I am an undergraduate student at Chongqing University of Posts and Telecommunications, pursuing degrees in Intelligence Science and Technology and Mathematics and Applied Mathematics. I will join The Chinese University of Hong Kong for an MSc in Mathematics in August 2027.</p>
+  <p>My interests span machine learning, financial time-series forecasting, computer vision, and intelligent systems powered by large language models. I enjoy connecting methodological research with practical applications.</p>
+  <div class="interest-list"><span>Time-series forecasting</span><span>LLM systems</span></div>
+</section>
+
+<section id="education" class="section">
+  <div class="section-heading"><h2>Education</h2></div>
+  <div class="entry institution-entry">
+    <img class="institution-logo" src="/assets/images/schools/cuhk.png" alt="The Chinese University of Hong Kong logo">
+    <div class="institution-details">
+    <div class="entry-head"><h3>The Chinese University of Hong Kong</h3><span class="date">Aug 2027 – Jun 2028</span></div>
+    <p class="entry-sub">MSc in Mathematics <span class="sub-note">· Incoming</span></p>
+    <p>Hong Kong, China</p>
+    </div>
   </div>
-</div>
+  <div class="entry institution-entry">
+    <img class="institution-logo" src="/assets/images/schools/cqupt.png" alt="Chongqing University of Posts and Telecommunications logo">
+    <div class="institution-details">
+    <div class="entry-head"><h3>Chongqing University of Posts and Telecommunications</h3><span class="date">Sep 2023 – Jun 2027</span></div>
+    <p class="entry-sub">BEng in Intelligence Science and Technology &amp; BSc in Mathematics and Applied Mathematics</p>
+    <p>Chongqing, China</p>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="section">
+  <div class="section-heading"><h2>Publication</h2></div>
+  <article class="publication">
+    <p class="publication-label">JOURNAL ARTICLE <span>2026</span></p>
+    <h3><a href="https://doi.org/10.1016/j.eswa.2026.133114">GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting</a></h3>
+    <p><strong>Changjun Li</strong>, Yonghong Li, Shuang Hu, Sidong Xian, and Linyan Zhou</p>
+    <p><em>Expert Systems with Applications</em>, vol. 331, part A, 133114, 2026.</p>
+    <a class="text-link" href="https://doi.org/10.1016/j.eswa.2026.133114">Read paper <span aria-hidden="true">↗</span></a>
+  </article>
+</section>
+
+<section id="projects" class="section">
+  <div class="section-heading"><h2>Selected Projects</h2></div>
+  <div class="entry">
+    <div class="entry-head"><h3>Scientific Image Manipulation Detection</h3><span class="date">2025 – 2026</span></div>
+    <p class="entry-sub">Computer vision · Kaggle silver medal</p>
+    <p>Developed a CNN–DINOv2 approach for image authenticity classification and pixel-level tamper segmentation, with test-time augmentation and adaptive mask post-processing. Ranked 64th of 1,564 teams in the Recod.ai/LUC challenge.</p>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">2026 – Present</span></div>
+    <p class="entry-sub">Intelligent assessment · Product design</p>
+    <p>Designed workflows for AI-assisted homework assessment, question-bank management, and teacher review. The system supports text, image, and code submissions and has served more than 6,000 teachers and students across 76 classes.</p>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><h3>Erlang Tianyan</h3><span class="date">2024 – 2025</span></div>
+    <p class="entry-sub">Computer vision · Edge deployment</p>
+    <p>Built a nine-class target recognition dataset and developed a CLAHE + CBAM-YOLOv10 detection model, deployed on Jetson Nano with TensorRT. The project was selected for the National College Student Innovation Annual Conference.</p>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="section-heading"><h2>Experience</h2></div>
+  <div class="entry experience-entry">
+    <img class="company-logo company-logo--deloitte" src="/assets/images/companies/deloitte.svg" alt="Deloitte China logo">
+    <div class="institution-details">
+    <div class="entry-head"><h3>Deloitte China</h3><span class="date">Aug 2026 – Oct 2026</span></div>
+    <p class="entry-sub">Technology Consultant Intern · T&amp;T EDA</p>
+    <p>Worked on intelligent customs-document processing, translating business requirements into product specifications and designing agent workflows integrating vision-language models, OCR, and data processing.</p>
+    </div>
+  </div>
+  <div class="entry experience-entry">
+    <img class="company-logo company-logo--mashang" src="/assets/images/companies/mashang.png" alt="MaShang Consumer Finance logo">
+    <div class="institution-details">
+    <div class="entry-head"><h3>MaShang Consumer Finance</h3><span class="date">Jul 2025 – Nov 2025</span></div>
+    <p class="entry-sub">AI Product Manager Intern · Enterprise Digitalization</p>
+    <p>Contributed to an enterprise AI assistant through intent recognition, knowledge quality evaluation, Text-to-SQL, and agent-based business workflows.</p>
+    </div>
+  </div>
+  <div class="entry experience-entry">
+    <img class="company-logo company-logo--southwest" src="/assets/images/companies/southwest.png" alt="Southwest Securities logo">
+    <div class="institution-details">
+    <div class="entry-head"><h3>Southwest Securities</h3><span class="date">Jan 2025 – Mar 2025</span></div>
+    <p class="entry-sub">Algorithm Engineer Intern · Financial Technology</p>
+    <p>Worked on customer analysis, segmentation, and risk prediction for margin-trading scenarios.</p>
+    </div>
+  </div>
+</section>
+
+<section id="honors" class="section">
+  <div class="section-heading"><h2>Selected Honors</h2></div>
+  <ul class="honors">
+    <li><span>2026</span> Kaggle Silver Medal, Scientific Image Tamper Detection Challenge · Top 4%</li>
+    <li><span>2025</span> National College Student Innovation Annual Conference · Selected project</li>
+    <li><span>2025</span> First Prize, CQUPT Mathematical Modeling Competition</li>
+    <li><span>2024</span> First Prize, Chongqing Division, Higher Education Press Cup Mathematical Modeling Competition</li>
+    <li><span>2024</span> National Third Prize, Huashu Cup Mathematical Modeling Competition</li>
+  </ul>
+</section>
