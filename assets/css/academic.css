@@ -64,7 +64,7 @@ body{font-size:18px}
 @media(max-width:500px){.institution-entry .institution-logo[src$="cuhk.png"]{width:52px}}
 
 /* Education uses its own compact emblem column. */
-.institution-entry{grid-template-columns:64px minmax(0,1fr);gap:22px}
+.institution-entry{grid-template-columns:80px minmax(0,1fr);gap:22px}
 .institution-entry .institution-logo{justify-self:center}
 @media(max-width:500px){.institution-entry{grid-template-columns:52px minmax(0,1fr);gap:14px}}
 
