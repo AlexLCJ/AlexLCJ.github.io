@@ -33,7 +33,7 @@ permalink: /
 <section id="publications" class="section">
   <div class="section-heading"><h2>Publication</h2></div>
   <article class="publication visual-entry">
-    <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="View the GBT-BiLSTM architecture figure"><img src="/assets/images/research/gbt-bilstm.png" alt="GBT-BiLSTM model architecture and research results" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="View the GBT-BiLSTM architecture figure"><img src="/assets/images/research/thumbnails/gbt-bilstm.webp" alt="GBT-BiLSTM model architecture and research results" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
     <p class="publication-label"><span class="publication-journal">Expert Systems with Applications · 2026</span><span class="publication-keywords">Granular-ball Computing · Financial Forecasting</span></p>
     <h3><a href="https://doi.org/10.1016/j.eswa.2026.133114">GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting</a></h3>
@@ -50,7 +50,7 @@ permalink: /
 <section id="projects" class="section">
   <div class="section-heading"><h2>Selected Projects</h2></div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/images/research/kaggle-silver.png" aria-label="View the Kaggle silver medal certificate"><img src="/assets/images/research/kaggle-silver.png" alt="Kaggle silver medal certificate for scientific image forgery detection" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/kaggle-silver.png" aria-label="View the Kaggle silver medal certificate"><img src="/assets/images/research/thumbnails/kaggle-silver.webp" alt="Kaggle silver medal certificate for scientific image forgery detection" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
     <div class="entry-head"><h3>Scientific Image Manipulation Detection</h3><span class="date">2025 – 2026</span></div>
     <p class="entry-sub">Computer vision · Kaggle silver medal</p>
@@ -58,7 +58,7 @@ permalink: /
     </div>
   </div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="Open the ZhiPing Classroom project presentation"><img src="/assets/images/research/zhiping-cover.png" alt="Cover of the ZhiPing Classroom project presentation" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="Open the ZhiPing Classroom project presentation"><img src="/assets/images/research/thumbnails/zhiping-cover.webp" alt="Cover of the ZhiPing Classroom project presentation" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
     <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">Nov 2025 – Jul 2026</span></div>
     <p class="entry-sub">Intelligent assessment · Product Manager</p>
@@ -66,7 +66,7 @@ permalink: /
     </div>
   </div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/images/research/erlang-tianyan.png" aria-label="View the Head-mounted reconstruction prototype and sensors image"><img src="/assets/images/research/erlang-tianyan.png" alt="Head-mounted reconstruction prototype and sensors" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/erlang-tianyan.png" aria-label="View the Head-mounted reconstruction prototype and sensors image"><img src="/assets/images/research/thumbnails/erlang-tianyan.webp" alt="Head-mounted reconstruction prototype and sensors" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
     <div class="entry-head"><h3>Erlang Tianyan: Head-Mounted 3D Reconstruction</h3><span class="date">Jul 2024 – Oct 2025</span></div>
     <p class="entry-sub">LiDAR–inertial reconstruction · Localization</p>

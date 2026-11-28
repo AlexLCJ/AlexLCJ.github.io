@@ -34,7 +34,7 @@ lang: zh-CN
 <section id="publications" class="section">
   <div class="section-heading"><h2>论文发表</h2></div>
   <article class="publication visual-entry">
-    <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="查看 GBT-BiLSTM 论文架构图"><img src="/assets/images/research/gbt-bilstm.png" alt="GBT-BiLSTM 模型架构与研究结果" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="查看 GBT-BiLSTM 论文架构图"><img src="/assets/images/research/thumbnails/gbt-bilstm.webp" alt="GBT-BiLSTM 模型架构与研究结果" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
       <p class="publication-label"><span class="publication-journal">Expert Systems with Applications · 2026</span><span class="publication-keywords">粒球计算 · 金融预测</span></p>
       <h3><a href="https://doi.org/10.1016/j.eswa.2026.133114">GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting</a></h3>
@@ -51,7 +51,7 @@ lang: zh-CN
 <section id="projects" class="section">
   <div class="section-heading"><h2>研究与项目</h2></div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/images/research/kaggle-silver.png" aria-label="查看 Kaggle 银牌证书"><img src="/assets/images/research/kaggle-silver.png" alt="科学图像伪造检测竞赛 Kaggle 银牌证书" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/kaggle-silver.png" aria-label="查看 Kaggle 银牌证书"><img src="/assets/images/research/thumbnails/kaggle-silver.webp" alt="科学图像伪造检测竞赛 Kaggle 银牌证书" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
       <div class="entry-head"><h3>科学图像伪造检测</h3><span class="date">2025 – 2026</span></div>
       <p class="entry-sub">计算机视觉 · Kaggle 银牌</p>
@@ -59,7 +59,7 @@ lang: zh-CN
     </div>
   </div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="查看智评学堂项目介绍"><img src="/assets/images/research/zhiping-cover.png" alt="智评学堂项目介绍封面" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="查看智评学堂项目介绍"><img src="/assets/images/research/thumbnails/zhiping-cover.webp" alt="智评学堂项目介绍封面" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
       <div class="entry-head"><h3>智评学堂：智能作业批改系统</h3><span class="date">2025 年 11 月 – 2026 年 7 月</span></div>
       <p class="entry-sub">智能评测 · 产品经理</p>
@@ -67,7 +67,7 @@ lang: zh-CN
     </div>
   </div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/images/research/erlang-tianyan.png" aria-label="查看二郎天眼设备示意图"><img src="/assets/images/research/erlang-tianyan.png" alt="头戴式三维重建设备及传感器" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/images/research/erlang-tianyan.png" aria-label="查看二郎天眼设备示意图"><img src="/assets/images/research/thumbnails/erlang-tianyan.webp" alt="头戴式三维重建设备及传感器" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
       <div class="entry-head"><h3>二郎天眼：头戴式三维重建</h3><span class="date">2024 年 7 月 – 2025 年 10 月</span></div>
       <p class="entry-sub">激光雷达惯性重建 · 定位</p>
