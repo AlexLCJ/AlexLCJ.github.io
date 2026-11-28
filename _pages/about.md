@@ -32,12 +32,15 @@ permalink: /
 
 <section id="publications" class="section">
   <div class="section-heading"><h2>Publication</h2></div>
-  <article class="publication">
+  <article class="publication visual-entry">
+    <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="View the GBT-BiLSTM architecture figure"><img src="/assets/images/research/gbt-bilstm.png" alt="GBT-BiLSTM model architecture and research results" loading="lazy"></a>
+    <div class="visual-details">
     <p class="publication-label">JOURNAL ARTICLE <span>2026</span></p>
     <h3><a href="https://doi.org/10.1016/j.eswa.2026.133114">GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting</a></h3>
     <p><strong>Changjun Li</strong>, Yonghong Li, Shuang Hu, Sidong Xian, and Linyan Zhou</p>
     <p><em>Expert Systems with Applications</em>, vol. 331, part A, 133114, 2026.</p>
     <a class="text-link" href="https://doi.org/10.1016/j.eswa.2026.133114">Read paper <span aria-hidden="true">↗</span></a>
+    </div>
   </article>
 </section>
 
@@ -48,15 +51,21 @@ permalink: /
     <p class="entry-sub">Computer vision · Kaggle silver medal</p>
     <p>Developed a DINOv2–CNN model for image-level forgery detection and pixel-level localization. Designed an inference pipeline with test-time augmentation, gradient-enhanced masking, morphological refinement, and validation-based threshold tuning. Ranked 64th of 1,564 teams, earning a Kaggle silver medal.</p>
   </div>
-  <div class="entry">
+  <div class="entry visual-entry">
+    <a class="research-image" href="/assets/images/research/zhiping-classroom.png" aria-label="View the ZhiPing Classroom project overview image"><img src="/assets/images/research/zhiping-classroom.png" alt="ZhiPing Classroom project overview" loading="lazy"></a>
+    <div class="visual-details">
     <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">2026 – Present</span></div>
     <p class="entry-sub">Intelligent assessment · Product design</p>
     <p>Designed an AI-assisted homework assessment system with teacher review, a hierarchical question bank, and AI assistants for teachers and students. The platform has served more than 6,000 users across 76 classes and processed over 170,000 grading tasks, with an 89% fully automated grading rate.</p>
+    </div>
   </div>
-  <div class="entry">
+  <div class="entry visual-entry">
+    <a class="research-image" href="/assets/images/research/erlang-tianyan.png" aria-label="View the Head-mounted reconstruction prototype and sensors image"><img src="/assets/images/research/erlang-tianyan.png" alt="Head-mounted reconstruction prototype and sensors" loading="lazy"></a>
+    <div class="visual-details">
     <div class="entry-head"><h3>Erlang Tianyan: Head-Mounted 3D Reconstruction</h3><span class="date">Jul 2024 – Oct 2025</span></div>
     <p class="entry-sub">LiDAR–inertial reconstruction · Localization</p>
     <p>Developed a LiDAR–inertial reconstruction and state estimation pipeline using motion compensation, geometric constraints, and Kalman filtering. Contributed to a self-attention odometry model for GNSS-denied localization and integrated LiDAR, depth-camera, and IMU sensors on NVIDIA Jetson Nano for real-time reconstruction. The project was selected for the 18th National College Students Innovation Annual Conference.</p>
+    </div>
   </div>
 </section>
 
