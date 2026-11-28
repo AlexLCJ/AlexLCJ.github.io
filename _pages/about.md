@@ -46,10 +46,13 @@ permalink: /
 
 <section id="projects" class="section">
   <div class="section-heading"><h2>Selected Projects</h2></div>
-  <div class="entry">
+  <div class="entry visual-entry">
+    <a class="research-image" href="/assets/images/research/kaggle-silver.png" aria-label="View the Kaggle silver medal certificate"><img src="/assets/images/research/kaggle-silver.png" alt="Kaggle silver medal certificate for scientific image forgery detection" loading="lazy"></a>
+    <div class="visual-details">
     <div class="entry-head"><h3>Scientific Image Manipulation Detection</h3><span class="date">2025 – 2026</span></div>
     <p class="entry-sub">Computer vision · Kaggle silver medal</p>
     <p>Developed a DINOv2–CNN model for image-level forgery detection and pixel-level localization. Designed an inference pipeline with test-time augmentation, gradient-enhanced masking, morphological refinement, and validation-based threshold tuning. Ranked 64th of 1,564 teams, earning a Kaggle silver medal.</p>
+    </div>
   </div>
   <div class="entry visual-entry">
     <a class="research-image" href="/assets/images/research/zhiping-classroom.png" aria-label="View the ZhiPing Classroom project overview image"><img src="/assets/images/research/zhiping-classroom.png" alt="ZhiPing Classroom project overview" loading="lazy"></a>
