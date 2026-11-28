@@ -88,7 +88,7 @@ lang: zh-CN
     <img class="company-logo company-logo--mashang" src="/assets/images/companies/mashang.png" alt="马上消费 Logo">
     <div class="institution-details"><div class="entry-head"><h3>马上消费金融</h3><span class="date">2025 年 7 月 – 2025 年 11 月</span></div>
       <p class="entry-sub">AI 产品经理实习生 · 企业数字化部</p>
-      <p>参与企业智能助手的意图识别、知识质量评估、Text-to-SQL 和基于智能体的业务流程设计。</p></div>
+      <p>参与企业智能办公助手“马小 i”的产品设计，负责意图识别、知识质量评估、Text-to-SQL 及基于智能体的业务流程设计。</p></div>
   </div>
   <div class="entry experience-entry">
     <img class="company-logo company-logo--southwest" src="/assets/images/companies/southwest.png" alt="西南证券 Logo">

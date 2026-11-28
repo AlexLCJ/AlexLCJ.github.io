@@ -90,7 +90,7 @@ permalink: /
     <div class="institution-details">
     <div class="entry-head"><h3>MaShang Consumer Finance</h3><span class="date">Jul 2025 – Nov 2025</span></div>
     <p class="entry-sub">AI Product Manager Intern · Enterprise Digitalization</p>
-    <p>Contributed to an enterprise AI assistant through intent recognition, knowledge quality evaluation, Text-to-SQL, and agent-based business workflows.</p>
+    <p>Contributed to the product design of MaXiaoI, an enterprise AI office assistant, working on intent recognition, knowledge quality evaluation, Text-to-SQL, and agent-based business workflows.</p>
     </div>
   </div>
   <div class="entry experience-entry">
