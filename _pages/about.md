@@ -6,8 +6,8 @@ permalink: /
   <p class="eyebrow">HELLO, I'M</p>
   <h2>Changjun Li<span class="intro-dot">.</span></h2>
   <p>I am an undergraduate student at Chongqing University of Posts and Telecommunications, pursuing degrees in Intelligence Science and Technology and Mathematics and Applied Mathematics. I will join The Chinese University of Hong Kong for an MSc in Mathematics in August 2027.</p>
-  <p>My interests span machine learning, financial time-series forecasting, computer vision, and intelligent systems powered by large language models. I enjoy connecting methodological research with practical applications. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
-  <div class="interest-list"><span>Time-series forecasting</span><span>LLM systems</span></div>
+  <p>My research interests include machine learning, financial time-series forecasting, large language models (LLMs), and AI agents. I enjoy connecting methodological research with practical applications. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
+  <div class="interest-list"><span>Time-series forecasting</span><span>LLMs &amp; Agents</span></div>
 </section>
 
 <section id="education" class="section">
