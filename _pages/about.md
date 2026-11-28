@@ -6,7 +6,7 @@ permalink: /
   <p class="eyebrow">HELLO, I'M</p>
   <h2>Changjun Li<span class="intro-dot">.</span></h2>
   <p>I am an undergraduate student at Chongqing University of Posts and Telecommunications, pursuing degrees in Intelligence Science and Technology and Mathematics and Applied Mathematics. I will join The Chinese University of Hong Kong for an MSc in Mathematics in August 2027.</p>
-  <p>My interests span machine learning, financial time-series forecasting, computer vision, and intelligent systems powered by large language models. I enjoy connecting methodological research with practical applications.</p>
+  <p>My interests span machine learning, financial time-series forecasting, computer vision, and intelligent systems powered by large language models. I enjoy connecting methodological research with practical applications. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
   <div class="interest-list"><span>Time-series forecasting</span><span>LLM systems</span></div>
 </section>
 
@@ -82,7 +82,7 @@ permalink: /
     <div class="institution-details">
     <div class="entry-head"><h3>Deloitte China</h3><span class="date">Aug 2026 – Oct 2026</span></div>
     <p class="entry-sub">Technology Consultant Intern · T&amp;T EDA</p>
-    <p>Worked on intelligent customs-document processing, translating business requirements into product specifications and designing agent workflows integrating vision-language models, OCR, and data processing.</p>
+    <p>Worked on intelligent customs-document processing for a Deloitte client, Mercedes-Benz, translating business requirements into product specifications and designing agent workflows integrating vision-language models, OCR, and data processing.</p>
     </div>
   </div>
   <div class="entry experience-entry">
@@ -100,6 +100,22 @@ permalink: /
     <p class="entry-sub">Algorithm Engineer Intern · Financial Technology</p>
     <p>Worked on customer analysis, segmentation, and risk prediction for margin-trading scenarios.</p>
     </div>
+  </div>
+</section>
+
+<section id="service" class="section">
+  <div class="section-heading"><h2>Academic Service &amp; Leadership</h2></div>
+  <div class="entry">
+    <h3>Reviewer · <em>Expert Systems with Applications</em></h3>
+    <p>Serve as a reviewer for the journal.</p>
+  </div>
+  <div class="entry">
+    <h3>Founder · S110 Studio</h3>
+    <p>Led a student team in the School of Mathematics, developing an AI-assisted grading platform and a JVM bytecode obfuscation tool.</p>
+  </div>
+  <div class="entry">
+    <h3>Partner · BiDeng Education</h3>
+    <p>Developed AI literacy programs for K–12 learners and taught foundational AI concepts.</p>
   </div>
 </section>
 

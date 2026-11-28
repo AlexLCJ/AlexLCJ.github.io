@@ -7,7 +7,7 @@ lang: zh-CN
   <p class="eyebrow">你好，我是</p>
   <h2>李昌峻<span class="intro-dot">.</span></h2>
   <p>我目前就读于重庆邮电大学，攻读智能科学与技术、数学与应用数学双学位。2027 年 8 月，我将赴香港中文大学攻读数学理学硕士。</p>
-  <p>我的研究与实践围绕机器学习展开，关注金融时间序列预测、计算机视觉和大语言模型驱动的智能系统。我希望把研究方法与实际问题相结合，探索从模型设计到落地应用的完整过程。</p>
+  <p>我的研究与实践围绕机器学习展开，关注金融时间序列预测、计算机视觉和大语言模型驱动的智能系统。我希望把研究方法与实际问题相结合，探索从模型设计到落地应用的完整过程。我同时担任 <em>Expert Systems with Applications</em> 期刊审稿人。</p>
   <div class="interest-list"><span>时间序列预测</span><span>大语言模型系统</span></div>
 </section>
 
@@ -82,7 +82,7 @@ lang: zh-CN
     <img class="company-logo company-logo--deloitte" src="/assets/images/companies/deloitte.svg" alt="德勤 Logo">
     <div class="institution-details"><div class="entry-head"><h3>德勤中国</h3><span class="date">2026 年 8 月 – 2026 年 10 月</span></div>
       <p class="entry-sub">技术咨询实习生 · T&amp;T EDA</p>
-      <p>参与关务单证智能处理，将业务需求转化为产品方案，设计融合视觉语言模型、OCR 和数据处理的智能体工作流。</p></div>
+      <p>为德勤客户梅赛德斯-奔驰参与关务单证智能处理，将业务需求转化为产品方案，设计融合视觉语言模型、OCR 和数据处理的智能体工作流。</p></div>
   </div>
   <div class="entry experience-entry">
     <img class="company-logo company-logo--mashang" src="/assets/images/companies/mashang.png" alt="马上消费 Logo">
@@ -95,6 +95,22 @@ lang: zh-CN
     <div class="institution-details"><div class="entry-head"><h3>西南证券</h3><span class="date">2025 年 1 月 – 2025 年 3 月</span></div>
       <p class="entry-sub">算法工程师实习生 · 金融科技部</p>
       <p>参与融资融券业务场景中的客户分析、客群细分和风险预测。</p></div>
+  </div>
+</section>
+
+<section id="service" class="section">
+  <div class="section-heading"><h2>学术服务与组织经历</h2></div>
+  <div class="entry">
+    <h3>期刊审稿人 · <em>Expert Systems with Applications</em></h3>
+    <p>担任该期刊审稿人。</p>
+  </div>
+  <div class="entry">
+    <h3>创始人 · S110 工作室</h3>
+    <p>带领数学学院学生团队，开发 AI 辅助作业批改平台和 JVM 字节码混淆工具。</p>
+  </div>
+  <div class="entry">
+    <h3>合伙人 · BiDeng 教育</h3>
+    <p>设计面向中小学生的人工智能启蒙课程，讲授 AI 基础知识。</p>
   </div>
 </section>
 
