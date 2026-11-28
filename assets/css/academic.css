@@ -80,3 +80,12 @@ body{font-size:18px}
 .research-image:hover,.research-image:focus-visible{border-color:#789c8d;outline-color:#34665b}
 @media(max-width:600px){.visual-entry{grid-template-columns:110px minmax(0,1fr);gap:15px}.research-image{width:110px;aspect-ratio:4/3}}
 @media(max-width:380px){.visual-entry{grid-template-columns:1fr}.research-image{width:min(100%,210px)}}
+
+/* A quiet, full-screen image viewer that preserves the page underneath. */
+.image-preview{position:fixed;inset:0;max-width:none;max-height:none;width:100%;height:100%;margin:0;padding:66px 32px 32px;border:0;background:transparent;overflow:hidden}
+.image-preview[open]{display:flex;align-items:center;justify-content:center}
+.image-preview::backdrop{background:rgba(18,26,23,.88)}
+.image-preview__image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:#fff;box-shadow:0 12px 50px rgba(0,0,0,.24)}
+.image-preview__close{position:absolute;top:15px;right:20px;width:42px;height:42px;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font:300 31px/1 Georgia,serif;cursor:pointer}
+.image-preview__close:hover,.image-preview__close:focus-visible{background:#fff;color:#1b2823;outline:2px solid #fff;outline-offset:3px}
+@media(max-width:600px){.image-preview{padding:65px 14px 20px}.image-preview__close{top:12px;right:14px}}

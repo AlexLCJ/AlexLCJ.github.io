@@ -33,5 +33,10 @@
     <main class="content">{{ content }}</main>
   </div>
   <footer><div>© {{ site.time | date: '%Y' }} Changjun Li <span>Academic homepage</span></div></footer>
+  <dialog class="image-preview" aria-label="Image preview">
+    <button class="image-preview__close" type="button" aria-label="Close image preview">&times;</button>
+    <img class="image-preview__image" alt="">
+  </dialog>
+  <script src="{{ '/assets/js/image-preview.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
