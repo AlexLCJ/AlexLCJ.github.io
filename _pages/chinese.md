@@ -82,7 +82,7 @@ lang: zh-CN
     <img class="company-logo company-logo--deloitte" src="/assets/images/companies/deloitte.svg" alt="德勤 Logo">
     <div class="institution-details"><div class="entry-head"><h3>德勤中国</h3><span class="date">2026 年 8 月 – 2026 年 10 月</span></div>
       <p class="entry-sub">技术咨询实习生 · T&amp;T EDA</p>
-      <p>为德勤客户梅赛德斯-奔驰参与关务单证智能处理，将业务需求转化为产品方案，设计融合视觉语言模型、OCR 和数据处理的智能体工作流。</p></div>
+      <p>参与德勤为梅赛德斯-奔驰提供的总额 280 万元技术咨询项目，负责关务单证智能处理的产品设计，将业务需求转化为产品方案，并设计融合视觉语言模型、OCR 和数据处理的智能体工作流。</p></div>
   </div>
   <div class="entry experience-entry">
     <img class="company-logo company-logo--mashang" src="/assets/images/companies/mashang.png" alt="马上消费 Logo">
