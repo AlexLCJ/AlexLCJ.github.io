@@ -7,7 +7,7 @@ lang: zh-CN
   <p class="eyebrow">你好，我是</p>
   <h2>李昌峻<span class="intro-dot">.</span></h2>
   <p>我目前就读于重庆邮电大学，攻读智能科学与技术、数学与应用数学双学位。2027 年 8 月，我将赴香港中文大学攻读数学理学硕士。</p>
-  <p>我的研究兴趣包括机器学习、金融时间序列预测、大语言模型和人工智能智能体。我希望把研究方法与实际问题相结合，探索从模型设计到落地应用的完整过程。我同时担任 <em>Expert Systems with Applications</em> 期刊审稿人。</p>
+  <p>我的研究兴趣包括机器学习、金融时间序列预测、大语言模型和 AI 智能体。我希望把研究方法与实际问题相结合，探索从模型设计到落地应用的完整过程。我同时担任 <em>Expert Systems with Applications</em> 期刊审稿人。</p>
   <div class="interest-list"><span>时间序列预测</span><span>大语言模型与智能体</span></div>
 </section>
 
