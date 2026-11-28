@@ -46,17 +46,17 @@ permalink: /
   <div class="entry">
     <div class="entry-head"><h3>Scientific Image Manipulation Detection</h3><span class="date">2025 – 2026</span></div>
     <p class="entry-sub">Computer vision · Kaggle silver medal</p>
-    <p>Developed a CNN–DINOv2 approach for image authenticity classification and pixel-level tamper segmentation, with test-time augmentation and adaptive mask post-processing. Ranked 64th of 1,564 teams in the Recod.ai/LUC challenge.</p>
+    <p>Developed a DINOv2–CNN model for image-level forgery detection and pixel-level localization. Designed an inference pipeline with test-time augmentation, gradient-enhanced masking, morphological refinement, and validation-based threshold tuning. Ranked 64th of 1,564 teams, earning a Kaggle silver medal.</p>
   </div>
   <div class="entry">
     <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">2026 – Present</span></div>
     <p class="entry-sub">Intelligent assessment · Product design</p>
-    <p>Designed workflows for AI-assisted homework assessment, question-bank management, and teacher review. The system supports text, image, and code submissions and has served more than 6,000 teachers and students across 76 classes.</p>
+    <p>Designed an AI-assisted homework assessment system with teacher review, a hierarchical question bank, and AI assistants for teachers and students. The platform has served more than 6,000 users across 76 classes and processed over 170,000 grading tasks, with an 89% fully automated grading rate.</p>
   </div>
   <div class="entry">
-    <div class="entry-head"><h3>Erlang Tianyan</h3><span class="date">2024 – 2025</span></div>
-    <p class="entry-sub">Computer vision · Edge deployment</p>
-    <p>Built a nine-class target recognition dataset and developed a CLAHE + CBAM-YOLOv10 detection model, deployed on Jetson Nano with TensorRT. The project was selected for the National College Student Innovation Annual Conference.</p>
+    <div class="entry-head"><h3>Erlang Tianyan: Head-Mounted 3D Reconstruction</h3><span class="date">Jul 2024 – Oct 2025</span></div>
+    <p class="entry-sub">LiDAR–inertial reconstruction · Localization</p>
+    <p>Developed a LiDAR–inertial reconstruction and state estimation pipeline using motion compensation, geometric constraints, and Kalman filtering. Contributed to a self-attention odometry model for GNSS-denied localization and integrated LiDAR, depth-camera, and IMU sensors on NVIDIA Jetson Nano for real-time reconstruction. The project was selected for the 18th National College Students Innovation Annual Conference.</p>
   </div>
 </section>
 
