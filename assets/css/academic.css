@@ -130,3 +130,6 @@ html:lang(zh-CN) .date{white-space:normal;text-align:right}
 
 /* Align the top content with the language switch on desktop. */
 @media(min-width:801px){.site-layout{padding-top:25px}}
+
+/* Give company marks a little more space before the experience text. */
+@media(min-width:501px){.experience-entry{grid-template-columns:136px minmax(0,1fr)}.experience-entry .company-logo{justify-self:center}}
