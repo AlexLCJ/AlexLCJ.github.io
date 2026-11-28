@@ -1,6 +1,8 @@
 (() => {
   const dialog = document.querySelector('.image-preview');
   const image = dialog.querySelector('.image-preview__image');
+  const documentFrame = dialog.querySelector('.image-preview__document');
+  const documentLink = dialog.querySelector('.image-preview__open-document');
   const closeButton = dialog.querySelector('.image-preview__close');
 
   if (typeof dialog.showModal !== 'function') return;
@@ -9,8 +11,18 @@
     link.addEventListener('click', (event) => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      image.src = link.href;
-      image.alt = link.querySelector('img').alt;
+      const isDocument = link.dataset.preview === 'pdf';
+      image.hidden = isDocument;
+      documentFrame.hidden = !isDocument;
+      documentLink.hidden = !isDocument;
+      dialog.setAttribute('aria-label', isDocument ? 'Document preview' : 'Image preview');
+      if (isDocument) {
+        documentFrame.src = link.href;
+        documentLink.href = link.href;
+      } else {
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+      }
       dialog.showModal();
       closeButton.focus();
     });
@@ -23,5 +35,6 @@
   dialog.addEventListener('close', () => {
     image.removeAttribute('src');
     image.alt = '';
+    documentFrame.removeAttribute('src');
   });
 })();

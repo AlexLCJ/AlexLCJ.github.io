@@ -36,6 +36,8 @@
   <dialog class="image-preview" aria-label="Image preview">
     <button class="image-preview__close" type="button" aria-label="Close image preview">&times;</button>
     <img class="image-preview__image" alt="">
+    <iframe class="image-preview__document" title="ZhiPing Classroom project presentation" hidden></iframe>
+    <a class="image-preview__open-document" href="{{ '/assets/documents/zhiping-classroom.pdf' | relative_url }}" target="_blank" rel="noopener" hidden>Open PDF ↗</a>
   </dialog>
   <script src="{{ '/assets/js/image-preview.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>

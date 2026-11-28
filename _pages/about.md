@@ -58,7 +58,7 @@ permalink: /
     </div>
   </div>
   <div class="entry visual-entry">
-    <a class="research-image" href="/assets/images/research/zhiping-classroom.png" aria-label="View the ZhiPing Classroom project overview image"><img src="/assets/images/research/zhiping-classroom.png" alt="ZhiPing Classroom project overview" width="170" height="128" loading="lazy"></a>
+    <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="Open the ZhiPing Classroom project presentation"><img src="/assets/images/research/zhiping-cover.png" alt="Cover of the ZhiPing Classroom project presentation" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
     <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">2026 – Present</span></div>
     <p class="entry-sub">Intelligent assessment · Product design</p>
