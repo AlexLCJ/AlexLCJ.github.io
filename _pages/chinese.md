@@ -63,7 +63,7 @@ lang: zh-CN
     <div class="visual-details">
       <div class="entry-head"><h3>智评学堂：智能作业批改系统</h3><span class="date">2025 年 11 月 – 2026 年 7 月</span></div>
       <p class="entry-sub">智能评测 · 产品经理</p>
-      <p>参与设计支持教师复核、分层题库和师生 AI 助手的智能作业批改系统。项目介绍显示，校内试点覆盖 41 位教师、72 个班级约 5,627 人，累计批改超过 40 万道题目。</p>
+      <p>参与设计支持教师复核、分层题库和师生 AI 助手的智能作业批改系统。该产品校内试点覆盖 41 位教师、72 个班级约 5,627 人，累计批改超过 40 万道题目。</p>
     </div>
   </div>
   <div class="entry visual-entry">
