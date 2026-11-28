@@ -104,11 +104,7 @@ permalink: /
 </section>
 
 <section id="service" class="section">
-  <div class="section-heading"><h2>Academic Service &amp; Leadership</h2></div>
-  <div class="entry">
-    <h3>Reviewer · <em>Expert Systems with Applications</em></h3>
-    <p>Serve as a reviewer for the journal.</p>
-  </div>
+  <div class="section-heading"><h2>Leadership</h2></div>
   <div class="entry">
     <h3>Founder · S110 Studio</h3>
     <p>Led a student team in the School of Mathematics, developing an AI-assisted grading platform and a JVM bytecode obfuscation tool.</p>

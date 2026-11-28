@@ -99,11 +99,7 @@ lang: zh-CN
 </section>
 
 <section id="service" class="section">
-  <div class="section-heading"><h2>学术服务与组织经历</h2></div>
-  <div class="entry">
-    <h3>期刊审稿人 · <em>Expert Systems with Applications</em></h3>
-    <p>担任该期刊审稿人。</p>
-  </div>
+  <div class="section-heading"><h2>组织经历</h2></div>
   <div class="entry">
     <h3>创始人 · S110 工作室</h3>
     <p>带领数学学院学生团队，开发 AI 辅助作业批改平台和 JVM 字节码混淆工具。</p>
