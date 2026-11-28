@@ -62,7 +62,7 @@ permalink: /
     <div class="visual-details">
     <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">Nov 2025 – Jul 2026</span></div>
     <p class="entry-sub">Intelligent assessment · Product Manager</p>
-    <p>Designed an AI-assisted homework assessment system with teacher review, a hierarchical question bank, and AI assistants for teachers and students. The platform has served more than 6,000 users across 76 classes and processed over 170,000 grading tasks, with an 89% fully automated grading rate.</p>
+    <p>Designed an AI-assisted homework assessment system with teacher review, a hierarchical question bank, and AI assistants for teachers and students. The project presentation reports a university pilot involving 41 teachers and approximately 5,627 people across 72 classes, with more than 400,000 questions graded.</p>
     </div>
   </div>
   <div class="entry visual-entry">
