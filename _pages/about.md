@@ -35,7 +35,7 @@ permalink: /
   <article class="publication visual-entry">
     <a class="research-image" href="/assets/images/research/gbt-bilstm.png" aria-label="View the GBT-BiLSTM architecture figure"><img src="/assets/images/research/gbt-bilstm.png" alt="GBT-BiLSTM model architecture and research results" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
-    <p class="publication-label">Expert Systems with Applications <span>· 2026</span></p>
+    <p class="publication-label"><span class="publication-journal">Expert Systems with Applications · 2026</span><span class="publication-keywords">Granular-ball Computing · Financial Forecasting</span></p>
     <h3><a href="https://doi.org/10.1016/j.eswa.2026.133114">GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting</a></h3>
     <p><strong>Changjun Li</strong>, Yonghong Li, Shuang Hu, Sidong Xian, and Linyan Zhou</p>
     <a class="text-link" href="https://doi.org/10.1016/j.eswa.2026.133114">Read paper <span aria-hidden="true">↗</span></a>
