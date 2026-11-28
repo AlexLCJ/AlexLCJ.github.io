@@ -60,8 +60,8 @@ permalink: /
   <div class="entry visual-entry">
     <a class="research-image" href="/assets/documents/zhiping-classroom.pdf" data-preview="pdf" aria-label="Open the ZhiPing Classroom project presentation"><img src="/assets/images/research/zhiping-cover.png" alt="Cover of the ZhiPing Classroom project presentation" width="170" height="128" loading="lazy"></a>
     <div class="visual-details">
-    <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">2026 – Present</span></div>
-    <p class="entry-sub">Intelligent assessment · Product design</p>
+    <div class="entry-head"><h3>ZhiPing Classroom</h3><span class="date">Nov 2025 – Jul 2026</span></div>
+    <p class="entry-sub">Intelligent assessment · Product Manager</p>
     <p>Designed an AI-assisted homework assessment system with teacher review, a hierarchical question bank, and AI assistants for teachers and students. The platform has served more than 6,000 users across 76 classes and processed over 170,000 grading tasks, with an 89% fully automated grading rate.</p>
     </div>
   </div>
