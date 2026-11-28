@@ -89,3 +89,13 @@ body{font-size:18px}
 .image-preview__close{position:absolute;top:15px;right:20px;width:42px;height:42px;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font:300 31px/1 Georgia,serif;cursor:pointer}
 .image-preview__close:hover,.image-preview__close:focus-visible{background:#fff;color:#1b2823;outline:2px solid #fff;outline-offset:3px}
 @media(max-width:600px){.image-preview{padding:65px 14px 20px}.image-preview__close{top:12px;right:14px}}
+
+/* Publication title and expandable abstract. */
+.publication h3 a{color:#171717}
+.publication h3 a:hover{color:#34665b}
+.publication-abstract{margin-top:15px}
+.publication-abstract summary{display:list-item;width:fit-content;color:#34665b;font:700 13px/1.5 Arial,sans-serif;cursor:pointer}
+.publication-abstract summary:hover{text-decoration:underline}
+.publication-abstract summary:focus-visible{outline:2px solid #34665b;outline-offset:4px}
+.publication-abstract p{margin-top:12px;color:#333;line-height:1.75}
+.publication-abstract .abstract-note{margin-top:8px;color:#68736e;font-size:12px}
