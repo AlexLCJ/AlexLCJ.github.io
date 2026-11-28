@@ -107,9 +107,13 @@ permalink: /
   <div class="section-heading"><h2>Selected Honors</h2></div>
   <ul class="honors">
     <li><span>2026</span> Kaggle Silver Medal, Scientific Image Tamper Detection Challenge · Top 4%</li>
+    <li><span>2026</span> Outstanding Student, Sci-Tech Innovation, CQUPT</li>
+    <li><span>2026</span> Outstanding Student Leader, CQUPT</li>
+    <li><span>2025</span> Outstanding Student, Sci-Tech Innovation, CQUPT</li>
     <li><span>2025</span> National College Student Innovation Annual Conference · Selected project</li>
     <li><span>2025</span> First Prize, CQUPT Mathematical Modeling Competition</li>
     <li><span>2024</span> First Prize, Chongqing Division, Higher Education Press Cup Mathematical Modeling Competition</li>
     <li><span>2024</span> National Third Prize, Huashu Cup Mathematical Modeling Competition</li>
+    <li><span>2024</span> Third Prize, 14th MathorCup Mathematical Modeling Competition</li>
   </ul>
 </section>
