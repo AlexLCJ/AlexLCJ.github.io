@@ -106,6 +106,6 @@ body{font-size:18px}
 .publication .publication-label .publication-journal{color:#34665b;font-weight:700}
 .publication .publication-label .publication-keywords{color:#52605b}
 
-/* Embed the three name glyphs so the requested Kai style works across devices. */
-@font-face{font-family:NameKai;src:url('../fonts/name-kai.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
-.chinese-name{font-family:NameKai,KaiTi,STKaiti,"楷体",serif;font-weight:400}
+/* Use Song-style type for the Chinese name, with a bundled fallback. */
+@font-face{font-family:NameSong;src:url('../fonts/name-song.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+.chinese-name{font-family:"Songti SC",SimSun,NameSong,serif;font-weight:400}
