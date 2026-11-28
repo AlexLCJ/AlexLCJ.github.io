@@ -1,43 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="{% if page.lang == 'zh-CN' %}zh-CN{% else %}en{% endif %}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Academic homepage of Changjun Li, researcher in machine learning and intelligent systems.">
-  <title>Changjun Li | Academic Homepage</title>
+  <title>{% if page.lang == 'zh-CN' %}李昌峻 | 学术主页{% else %}Changjun Li | Academic Homepage{% endif %}</title>
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#about">CHANGJUN LI <span>/ ACADEMIC HOMEPAGE</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a>
+      <a class="brand" href="#about">CHANGJUN LI <span>/{% if page.lang == 'zh-CN' %} 学术主页{% else %} ACADEMIC HOMEPAGE{% endif %}</span></a>
+      <nav aria-label="{% if page.lang == 'zh-CN' %}页面导航{% else %}Main navigation{% endif %}">
+        {% if page.lang == 'zh-CN' %}<a href="#about">关于</a><a href="#education">教育经历</a><a href="#publications">论文发表</a><a href="#projects">研究与项目</a><a href="#experience">实习经历</a><a href="#honors">荣誉</a>{% else %}<a href="#about">About</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a>{% endif %}
       </nav>
     </div>
   </header>
   <div class="site-layout">
-    <aside class="profile" aria-label="Profile and contact information">
+    <a class="language-switch" href="{% if page.lang == 'zh-CN' %}{{ '/' | relative_url }}{% else %}{{ '/zh/' | relative_url }}{% endif %}" hreflang="{% if page.lang == 'zh-CN' %}en{% else %}zh-CN{% endif %}">{% if page.lang == 'zh-CN' %}English{% else %}中文{% endif %}</a>
+    <aside class="profile" aria-label="{% if page.lang == 'zh-CN' %}个人资料与联系方式{% else %}Profile and contact information{% endif %}">
       <img class="portrait" src="{{ '/images/My2.jpg' | relative_url }}" alt="Portrait of Changjun Li">
       <h1>Changjun Li <span class="chinese-name" lang="zh-Hans">李昌峻</span></h1>
-      <p class="profile-role">Researcher in AI &amp;<br>Applied Machine Learning</p>
+      <p class="profile-role">{% if page.lang == 'zh-CN' %}人工智能与<br>应用机器学习研究{% else %}Researcher in AI &amp;<br>Applied Machine Learning{% endif %}</p>
       <div class="profile-links">
-        <div class="profile-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.1 7 13 7 13s7-7.9 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span>Chongqing, China</span></div>
+        <div class="profile-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.1 7 13 7 13s7-7.9 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span>{% if page.lang == 'zh-CN' %}中国 · 重庆{% else %}Chongqing, China{% endif %}</span></div>
         <a class="profile-link" href="mailto:AlexCJLi@163.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm2 2v.4l8 5.3 8-5.3V7l-8 5.3L4 7z"/></svg><span>AlexCJLi@163.com</span></a>
         <a class="profile-link" href="https://github.com/AlexLCJ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.29.94.1-.73.4-1.23.72-1.51-2.5-.29-5.14-1.26-5.14-5.6 0-1.24.44-2.25 1.17-3.05-.12-.29-.51-1.44.11-3.01 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.65 0c2.16-1.46 3.1-1.16 3.1-1.16.62 1.57.23 2.72.11 3.01.73.8 1.17 1.81 1.17 3.05 0 4.35-2.64 5.3-5.15 5.59.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .7z"/></svg><span>AlexLCJ</span></a>
         <a class="profile-link" href="https://www.linkedin.com/in/%E6%98%8C%E5%B3%BB-%E6%9D%8E/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3v10zM6.5 7.6a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM19 19h-3v-5.2c0-3.1-3.5-2.8-3.5 0V19h-3V9h3v1.4C13.9 7.8 19 7.6 19 13v6z"/></svg><span>LinkedIn · Changjun Li</span></a>
-        <a class="profile-link" href="https://changjun-li-portfolio.alexcjli.workers.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a16 16 0 0 0-1.3-3.6A8.1 8.1 0 0 1 18.9 8zM12 4c.8 1 1.4 2.4 1.8 4h-3.6C10.6 6.4 11.2 5 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a20 20 0 0 0 0 4H4.3zm.8 2h3a16 16 0 0 0 1.3 3.6A8.1 8.1 0 0 1 5.1 16zm3-8h-3a8.1 8.1 0 0 1 4.3-3.6A16 16 0 0 0 8.1 8zm3.9 12c-.8-1-1.4-2.4-1.8-4h3.6c-.4 1.6-1 3-1.8 4zm2.2-6H9.8a18 18 0 0 1 0-4h4.4a18 18 0 0 1 0 4zm.4 5.6a16 16 0 0 0 1.3-3.6h3a8.1 8.1 0 0 1-4.3 3.6zm1.7-5.6a20 20 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>Personal website</span></a>
+        <a class="profile-link" href="https://changjun-li-portfolio.alexcjli.workers.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a16 16 0 0 0-1.3-3.6A8.1 8.1 0 0 1 18.9 8zM12 4c.8 1 1.4 2.4 1.8 4h-3.6C10.6 6.4 11.2 5 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a20 20 0 0 0 0 4H4.3zm.8 2h3a16 16 0 0 0 1.3 3.6A8.1 8.1 0 0 1 5.1 16zm3-8h-3a8.1 8.1 0 0 1 4.3-3.6A16 16 0 0 0 8.1 8zm3.9 12c-.8-1-1.4-2.4-1.8-4h3.6c-.4 1.6-1 3-1.8 4zm2.2-6H9.8a18 18 0 0 1 0-4h4.4a18 18 0 0 1 0 4zm.4 5.6a16 16 0 0 0 1.3-3.6h3a8.1 8.1 0 0 1-4.3 3.6zm1.7-5.6a20 20 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>{% if page.lang == 'zh-CN' %}个人网站{% else %}Personal website{% endif %}</span></a>
       </div>
     </aside>
     <main class="content">{{ content }}</main>
   </div>
-  <footer><div>© {{ site.time | date: '%Y' }} Changjun Li <span>Academic homepage</span></div></footer>
+  <footer><div>© {{ site.time | date: '%Y' }} Changjun Li <span>{% if page.lang == 'zh-CN' %}学术主页{% else %}Academic homepage{% endif %}</span></div></footer>
   <dialog class="image-preview" aria-label="Image preview">
-    <button class="image-preview__close" type="button" aria-label="Close image preview">&times;</button>
+    <button class="image-preview__close" type="button" aria-label="{% if page.lang == 'zh-CN' %}关闭预览{% else %}Close image preview{% endif %}">&times;</button>
     <img class="image-preview__image" alt="">
-    <iframe class="image-preview__document" title="ZhiPing Classroom project presentation" hidden></iframe>
-    <a class="image-preview__open-document" href="{{ '/assets/documents/zhiping-classroom.pdf' | relative_url }}" target="_blank" rel="noopener" hidden>Open PDF ↗</a>
+    <iframe class="image-preview__document" title="{% if page.lang == 'zh-CN' %}智评学堂项目介绍{% else %}ZhiPing Classroom project presentation{% endif %}" hidden></iframe>
+    <a class="image-preview__open-document" href="{{ '/assets/documents/zhiping-classroom.pdf' | relative_url }}" target="_blank" rel="noopener" hidden>{% if page.lang == 'zh-CN' %}单独打开 PDF{% else %}Open PDF{% endif %} ↗</a>
   </dialog>
   <script src="{{ '/assets/js/image-preview.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>

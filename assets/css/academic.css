@@ -116,3 +116,14 @@ body{font-size:18px}
 .image-preview__open-document{position:absolute;top:24px;left:32px;color:#fff;font:600 13px/1.4 Arial,sans-serif}
 .image-preview__open-document:hover,.image-preview__open-document:focus-visible{color:#fff;text-decoration:underline}
 @media(max-width:600px){.image-preview__open-document{top:23px;left:16px}}
+
+/* Language links navigate to separately authored pages. */
+.site-layout{position:relative}
+.language-switch{position:absolute;top:20px;right:30px;display:inline-flex;align-items:center;justify-content:center;min-width:62px;padding:6px 12px;border:1px solid #d4dfd8;border-radius:4px;background:#fbfcfa;color:#315b50;font:600 13px/1.35 Arial,sans-serif}
+.language-switch:hover,.language-switch:focus-visible{border-color:#83a497;background:#edf4ef;text-decoration:none;outline-color:#34665b}
+html:lang(zh-CN) .content{font-family:"Songti SC","Noto Serif SC",SimSun,serif}
+html:lang(zh-CN) .intro p:not(.eyebrow){line-height:1.9}
+html:lang(zh-CN) .entry p,html:lang(zh-CN) .publication p{line-height:1.8}
+html:lang(zh-CN) .entry h3,html:lang(zh-CN) .section-heading h2{letter-spacing:0}
+html:lang(zh-CN) .date{white-space:normal;text-align:right}
+@media(max-width:800px){.language-switch{top:10px;right:22px}html:lang(zh-CN) .date{text-align:left}}

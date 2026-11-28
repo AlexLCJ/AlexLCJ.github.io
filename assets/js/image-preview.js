@@ -15,7 +15,8 @@
       image.hidden = isDocument;
       documentFrame.hidden = !isDocument;
       documentLink.hidden = !isDocument;
-      dialog.setAttribute('aria-label', isDocument ? 'Document preview' : 'Image preview');
+      const isChinese = document.documentElement.lang === 'zh-CN';
+      dialog.setAttribute('aria-label', isChinese ? (isDocument ? '文档预览' : '图片预览') : (isDocument ? 'Document preview' : 'Image preview'));
       if (isDocument) {
         documentFrame.src = link.href;
         documentLink.href = link.href;
