@@ -82,7 +82,7 @@ permalink: /
     <div class="institution-details">
     <div class="entry-head"><h3>Deloitte China</h3><span class="date">Aug 2026 – Oct 2026</span></div>
     <p class="entry-sub">Technology Consultant Intern · T&amp;T EDA</p>
-    <p>Contributed to a RMB 2.8 million Deloitte technology consulting engagement for Mercedes-Benz, leading product design for intelligent customs-document processing. Translated business requirements into product specifications and designed agent workflows integrating vision-language models, OCR, and data processing.</p>
+    <p>Worked on a RMB 2.8 million technology consulting project for Mercedes-Benz, leading product design for intelligent customs-document processing. Translated business requirements into product specifications and designed agent workflows integrating vision-language models, OCR, and data processing.</p>
     </div>
   </div>
   <div class="entry experience-entry">
