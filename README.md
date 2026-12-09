@@ -1,5 +1,7 @@
 # Changjun Li — Academic Homepage
 
+Online: <https://alexlcj.github.io/>
+
 Personal academic homepage built with Jekyll and hosted on GitHub Pages.
 
 - Edit the page content in `_pages/about.md`.
