@@ -2,15 +2,15 @@
 layout: academic
 lang: en
 title: "Changjun Li / 李昌峻 | Academic Homepage"
-description: "Changjun Li (李昌峻) studies at Chongqing University of Posts and Telecommunications (CQUPT). Research in machine learning, financial time-series forecasting and AI agents."
+description: "Changjun Li (李昌峻) studies at Chongqing University of Posts and Telecommunications (CQUPT). Research on financial time-series forecasting, LLMs, and finance agents."
 permalink: /
 ---
 <section id="about" class="intro">
   <p class="eyebrow">HELLO, I'M</p>
   <h2>Changjun Li<span class="intro-dot">.</span></h2>
   <p>I am an undergraduate student at Chongqing University of Posts and Telecommunications, pursuing degrees in Intelligence Science and Technology and Mathematics and Applied Mathematics. I will join The Chinese University of Hong Kong for an MSc in Mathematics in August 2027.</p>
-  <p>My research interests include machine learning, financial time-series forecasting, large language models (LLMs), and AI agents. I enjoy connecting methodological research with practical applications. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
-  <div class="interest-list"><span>Time-series forecasting</span><span>LLMs &amp; Agents</span></div>
+  <p>My research interests include machine learning, financial time-series forecasting, LLMs, and AI agents, particularly finance agents. I enjoy connecting methodological research with practical applications. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
+  <div class="interest-list"><span>Time-series forecasting</span><span>LLMs &amp; Agents</span><span>AI4Finance</span></div>
 </section>
 
 <section id="education" class="section">
