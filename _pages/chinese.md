@@ -1,5 +1,7 @@
 ---
 layout: academic
+title: "李昌峻 / Changjun Li | 学术主页"
+description: "李昌峻（Changjun Li），重庆邮电大学本科生，研究方向包括机器学习、金融时间序列预测、大语言模型与智能体。这里收录了我的 GBT-BiLSTM 论文、研究项目与实习经历。"
 permalink: /zh/
 lang: zh-CN
 ---

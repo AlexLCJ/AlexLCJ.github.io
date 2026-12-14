@@ -1,0 +1,59 @@
+{% assign home = '/' | absolute_url %}
+{% assign canonical = page.url | absolute_url %}
+{% assign portrait = '/images/My2.jpg' | absolute_url %}
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{ canonical }}">
+<link rel="alternate" hreflang="en" href="{{ home }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ home }}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ portrait }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "inLanguage": {{ page.lang | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ home }}#person",
+    "name": "Changjun Li",
+    "alternateName": ["李昌峻", "AlexLCJ"],
+    "givenName": "Changjun",
+    "familyName": "Li",
+    "url": "{{ home }}",
+    "image": "{{ portrait }}",
+    "description": {{ page.description | jsonify }},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Chongqing University of Posts and Telecommunications",
+      "alternateName": ["重庆邮电大学", "CQUPT"]
+    },
+    "knowsAbout": ["Machine learning", "Financial time-series forecasting", "Large language models", "AI agents"],
+    "sameAs": [
+      "https://github.com/AlexLCJ",
+      "https://www.linkedin.com/in/%E6%98%8C%E5%B3%BB-%E6%9D%8E/",
+      "https://changjun-li-portfolio.alexcjli.workers.dev/"
+    ]
+  },
+  "hasPart": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.1016/j.eswa.2026.133114",
+    "name": "GBT-BiLSTM: A novel fusion network with granular-ball computing for financial time series forecasting",
+    "author": [
+      {"@id": "{{ home }}#person"},
+      {"@type": "Person", "name": "Yonghong Li"},
+      {"@type": "Person", "name": "Shuang Hu"},
+      {"@type": "Person", "name": "Sidong Xian"},
+      {"@type": "Person", "name": "Linyan Zhou"}
+    ],
+    "isPartOf": {"@type": "Periodical", "name": "Expert Systems with Applications"}
+  }
+}
+</script>

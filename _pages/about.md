@@ -1,5 +1,8 @@
 ---
 layout: academic
+lang: en
+title: "Changjun Li / 李昌峻 | Academic Homepage"
+description: "Changjun Li (李昌峻) studies at Chongqing University of Posts and Telecommunications (CQUPT). Research in machine learning, financial time-series forecasting and AI agents."
 permalink: /
 ---
 <section id="about" class="intro">

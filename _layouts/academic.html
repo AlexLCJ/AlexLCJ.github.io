@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic homepage of Changjun Li, researcher in machine learning and intelligent systems.">
-  <title>{% if page.lang == 'zh-CN' %}李昌峻 | 学术主页{% else %}Changjun Li | Academic Homepage{% endif %}</title>
+  {% include academic-seo.html %}
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
