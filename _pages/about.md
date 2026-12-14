@@ -10,7 +10,7 @@ permalink: /
   <h2>Changjun Li<span class="intro-dot">.</span></h2>
   <p>I am an undergraduate student at Chongqing University of Posts and Telecommunications, pursuing degrees in Intelligence Science and Technology and Mathematics and Applied Mathematics. I will join The Chinese University of Hong Kong for an MSc in Mathematics in August 2027.</p>
   <p>My research interests include machine learning, financial time-series forecasting, LLMs, and finance agents. I’m also interested in enterprise digital transformation, especially how AI agents can help teams share knowledge, coordinate work, and make decisions. I also serve as a reviewer for <em>Expert Systems with Applications</em>.</p>
-  <div class="interest-list"><span>Time-series forecasting</span><span>LLMs &amp; Agents</span><span>AI4Finance</span></div>
+  <div class="interest-list"><span>Time-series forecasting</span><span>LLMs &amp; Agents</span><span>AI4Finance</span><span>Enterprise Digitalization</span><span>Organizational Intelligence</span></div>
 </section>
 
 <section id="education" class="section">
